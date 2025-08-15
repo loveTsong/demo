@@ -1,0 +1,10 @@
+{
+  "name": "时间插件",
+  "description": "一个查询当前时间的插件",
+  "checksum": "",
+  "type": "java",
+  "uniqueness": {
+    "artifactId": "cal-plugin",
+    "groupId": "com-example"
+  }
+}
